@@ -105,6 +105,10 @@ func _on_button_pressed() -> void:
 
 
 func _on_return_button_pressed() -> void:
+	if current_face_index != null:
+		face_display_list[current_face_index].face_button.button_pressed = false
+	
+	toggle_buttons(DiceManager.DISABLE)
 	await DiceManager.round_ended() # called solely for discarding dice
 	GameData.intermission = false
 	self.visible = false
@@ -113,3 +117,9 @@ func _on_return_button_pressed() -> void:
 	shop.current_display = null
 	current_face_index = null
 	display_dice_faces(shop.current_dice, shop.current_display)
+
+func toggle_buttons(toggle: bool) -> void:
+	button_return.disabled = toggle
+	for button in value_button_list:
+		button.disabled = toggle
+	

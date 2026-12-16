@@ -94,6 +94,7 @@ func dice_button_pressed():
 	face_display.visible = true
 	await DiceManager.round_started() # Called solely for drawing dice
 	DiceManager.toggle_all_dice(DiceManager.ENABLE)
+	face_display.toggle_buttons(DiceManager.ENABLE)
 
 func _on_dice_selected(dice: DiceInfo):
 	if dice != current_dice or dice == null:

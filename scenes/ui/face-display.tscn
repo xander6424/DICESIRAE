@@ -14,25 +14,6 @@ layout_mode = 3
 anchors_preset = 0
 script = ExtResource("1_sfljy")
 
-[node name="Face1" type="Node2D" parent="." unique_id=919810119]
-unique_name_in_owner = true
-
-[node name="FaceSprite" type="Sprite2D" parent="Face1" unique_id=609812134]
-scale = Vector2(1.5, 1.5)
-texture = ExtResource("1_5xgxs")
-
-[node name="FaceButton" type="TextureButton" parent="Face1" unique_id=143842703]
-offset_left = -24.0
-offset_top = -24.0
-offset_right = 8.0
-offset_bottom = 8.0
-scale = Vector2(1.5, 1.5)
-toggle_mode = true
-button_group = SubResource("ButtonGroup_c5p3p")
-texture_pressed = ExtResource("2_ep0kx")
-texture_hover = ExtResource("3_sfljy")
-texture_click_mask = ExtResource("4_fv3yw")
-
 [node name="Face2" type="Node2D" parent="." unique_id=803565884]
 unique_name_in_owner = true
 position = Vector2(48, 0)
@@ -133,12 +114,31 @@ texture_pressed = ExtResource("2_ep0kx")
 texture_hover = ExtResource("3_sfljy")
 texture_click_mask = ExtResource("4_fv3yw")
 
+[node name="Face1" type="Node2D" parent="." unique_id=919810119]
+unique_name_in_owner = true
+
+[node name="FaceSprite" type="Sprite2D" parent="Face1" unique_id=609812134]
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("1_5xgxs")
+
+[node name="FaceButton" type="TextureButton" parent="Face1" unique_id=143842703]
+offset_left = -24.0
+offset_top = -24.0
+offset_right = 8.0
+offset_bottom = 8.0
+scale = Vector2(1.5, 1.5)
+toggle_mode = true
+button_group = SubResource("ButtonGroup_c5p3p")
+texture_pressed = ExtResource("2_ep0kx")
+texture_hover = ExtResource("3_sfljy")
+texture_click_mask = ExtResource("4_fv3yw")
+
 [node name="Buttons" type="Control" parent="." unique_id=476188121]
 anchors_preset = 0
 offset_left = -29.0
 offset_top = -14.0
-offset_right = 11.0
-offset_bottom = 26.0
+offset_right = -29.0
+offset_bottom = -14.0
 
 [node name="Label" type="Label" parent="Buttons" unique_id=511734275]
 layout_mode = 0
@@ -222,12 +222,12 @@ offset_bottom = 89.0
 theme_override_font_sizes/font_size = 8
 text = "RETURN"
 
-[connection signal="toggled" from="Face1/FaceButton" to="." method="_on_face_toggled"]
 [connection signal="toggled" from="Face2/FaceButton" to="." method="_on_face_toggled"]
 [connection signal="toggled" from="Face3/FaceButton" to="." method="_on_face_toggled"]
 [connection signal="toggled" from="Face4/FaceButton" to="." method="_on_face_toggled"]
 [connection signal="toggled" from="Face5/FaceButton" to="." method="_on_face_toggled"]
 [connection signal="toggled" from="Face6/FaceButton" to="." method="_on_face_toggled"]
+[connection signal="toggled" from="Face1/FaceButton" to="." method="_on_face_toggled"]
 [connection signal="pressed" from="Buttons/Button1" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Buttons/Button2" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Buttons/Button3" to="." method="_on_button_pressed"]
