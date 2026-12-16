@@ -8,6 +8,19 @@ const FACE_TEXTURES: Array[Texture2D] = [
 	preload("uid://d0wtavxqx5a2a"),
 	preload("uid://c78k2icikwp7g")
 ]
+const ROUND_TEXTURES: Array[Texture2D] = [
+	preload("uid://cbcsoair2ex4i"),
+	preload("uid://eja8226ywppq"),
+	preload("uid://b4bde5tuoyo1m")
+]
+const BOSS_TEXTURES: Array[Texture2D] = [
+	preload("uid://wwy7udrhilml"), # Royalty
+	preload("uid://cwtetkvqvkc5b"), # Tycoon
+	preload("uid://dytya3ws2iy66"), # Hunger
+	preload("uid://coe3osy6jfbeu"), # Clash
+	preload("uid://bm32jegi4xg0w") # Luck
+]
+
 const DRAW_PILE_POSITION: Vector2 = Vector2(140.0, 85.0)
 const DISCARD_PILE_POSITION: Vector2 = Vector2(-140.0, 85.0)
 

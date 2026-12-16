@@ -12,6 +12,7 @@ const SCOREBUTTON_READY_HOVER = preload("uid://cia4rmehekym7")
 @onready var lots_label: Label = %Lots
 @onready var reroll_label: Label = %Rerolls
 @onready var money_label: Label = %Money
+@onready var round_label: Label = %Round
 @onready var grand_total_label: Label = %Total
 @onready var total_to_beat_label: Label = %TotalToBeat
 
@@ -34,6 +35,7 @@ func _update_labels() -> void:
 	lots_label.text = "Lots: " + str(GameData.lots)
 	reroll_label.text = "Rerolls: " + str(GameData.rerolls)
 	money_label.text = "Money: $" + str(GameData.money)
+	round_label.text = "ROUND " + str(GameData.round_number)
 	grand_total_label.text = "TOTAL: " + str(GameData.grand_total)
 	total_to_beat_label.text = "Score to Beat: " + str(GameData.score_to_beat) # Change?
 	

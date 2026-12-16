@@ -7,6 +7,7 @@ signal _update_intermission()
 
 @onready var background: ColorRect = %Background
 @onready var title: RichTextLabel = %Title
+@onready var round_display: Sprite2D = %RoundDisplay
 @onready var roll_button: TextureButton = %RollButton
 @onready var score_button: TextureButton = %ScoreButton
 @onready var intermission: Control = %Intermission
@@ -57,6 +58,7 @@ func _on_reset_round() -> void:
 	# Move all dice to draw pile and shuffle
 	await DiceManager.round_started()
 	DiceManager.toggle_all_dice(DiceManager.DISABLE)
+	round_display.new_round()
 	roll_button.disabled = false
 	score_button.disabled = false
 	
