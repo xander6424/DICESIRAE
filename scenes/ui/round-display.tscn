@@ -18,3 +18,5 @@ offset_bottom = 16.0
 texture_pressed = ExtResource("2_2k2dq")
 texture_hover = ExtResource("3_wupxu")
 texture_click_mask = ExtResource("4_ybo6d")
+
+[connection signal="pressed" from="RoundButton" to="." method="_round_button_pressed"]

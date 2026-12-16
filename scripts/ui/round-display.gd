@@ -1,5 +1,6 @@
 extends Sprite2D
 
+@onready var round_menu: Control = %RoundMenu
 var internal_counter = 0
 
 func new_round() -> void:
@@ -11,5 +12,8 @@ func new_round() -> void:
 		
 	# this can also determine which boss is selected when its a round of 3?
 
-# on clicked
-	# show round timeline scene
+func _round_button_pressed() -> void:
+	if !round_menu.visible:
+		round_menu.visible = true
+	else:
+		round_menu.visible = false

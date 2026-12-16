@@ -23,6 +23,7 @@
 [ext_resource type="PackedScene" uid="uid://b8p5ft131lrrs" path="res://scenes/ui/intermission.tscn" id="16_jbj1t"]
 [ext_resource type="Texture2D" uid="uid://cch6ic10cnrpr" path="res://assets/ui/pieces-slots.png" id="16_muem4"]
 [ext_resource type="PackedScene" uid="uid://ce5wxy5hqd3ok" path="res://scenes/ui/face-display.tscn" id="17_pm3ni"]
+[ext_resource type="PackedScene" uid="uid://gtg1q6q68h7d" path="res://scenes/ui/round-menu.tscn" id="20_og1vs"]
 [ext_resource type="PackedScene" uid="uid://becodm3xrbdtc" path="res://scenes/ui/round-display.tscn" id="24_y6deb"]
 
 [sub_resource type="InputEventKey" id="InputEventKey_0wfyh"]
@@ -233,6 +234,14 @@ offset_left = 301.0
 offset_top = 99.0
 offset_right = 301.0
 offset_bottom = 99.0
+
+[node name="RoundMenu" parent="." unique_id=2008811782 instance=ExtResource("20_og1vs")]
+unique_name_in_owner = true
+visible = false
+offset_left = 224.0
+offset_top = 5.0
+offset_right = 224.0
+offset_bottom = 5.0
 
 [node name="Intermission" parent="." unique_id=1607318169 instance=ExtResource("16_jbj1t")]
 unique_name_in_owner = true
