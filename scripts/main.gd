@@ -42,6 +42,7 @@ func _on_reset_round() -> void:
 	GameData.round_number += 1
 	print("ROUND ", GameData.round_number, "\n")
 	
+	
 	# Activate pieces at beginning of round (temporary location)
 	GameData.bonus_lots = 0
 	GameData.bonus_rerolls = 0
