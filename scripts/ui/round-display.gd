@@ -15,7 +15,7 @@ func new_round() -> void:
 		GameData.round_reward = 1
 	
 	round_menu.current_round = round_menu.round_list[internal_counter]
-	self.texture = DiceData.ROUND_TEXTURES[internal_counter]
+	self.texture = round_menu.current_round.round_texture
 	internal_counter += 1
 	GameData.round_reward += 1
 	

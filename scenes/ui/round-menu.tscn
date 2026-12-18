@@ -108,7 +108,8 @@ theme_override_fonts/font = ExtResource("1_0hu4r")
 theme_override_font_sizes/font_size = 32
 text = "ROUND N"
 
-[node name="RoundTexture" type="TextureRect" parent="Container/MarginContainer/VBoxContainer/PanelContainer1/HBoxContainer1/RoundContainer/VBoxContainer" unique_id=384333507]
+[node name="RoundTexture1" type="TextureRect" parent="Container/MarginContainer/VBoxContainer/PanelContainer1/HBoxContainer1/RoundContainer/VBoxContainer" unique_id=384333507]
+unique_name_in_owner = true
 layout_mode = 2
 texture = ExtResource("2_bld0s")
 expand_mode = 5
@@ -182,7 +183,8 @@ theme_override_fonts/font = ExtResource("1_0hu4r")
 theme_override_font_sizes/font_size = 32
 text = "ROUND N"
 
-[node name="RoundTexture" type="TextureRect" parent="Container/MarginContainer/VBoxContainer/PanelContainer2/HBoxContainer2/RoundContainer/VBoxContainer" unique_id=1043400143]
+[node name="RoundTexture2" type="TextureRect" parent="Container/MarginContainer/VBoxContainer/PanelContainer2/HBoxContainer2/RoundContainer/VBoxContainer" unique_id=1043400143]
+unique_name_in_owner = true
 layout_mode = 2
 texture = ExtResource("3_b7v7r")
 expand_mode = 5
@@ -256,18 +258,18 @@ theme_override_fonts/font = ExtResource("1_0hu4r")
 theme_override_font_sizes/font_size = 32
 text = "ROUND N"
 
-[node name="RoundTexture" type="TextureRect" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3/RoundContainer/VBoxContainer" unique_id=597713378]
+[node name="BossTexture" type="TextureRect" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3/RoundContainer/VBoxContainer" unique_id=597713378]
+unique_name_in_owner = true
 layout_mode = 2
 texture = ExtResource("4_ip1ul")
 expand_mode = 5
 stretch_mode = 5
 
-[node name="RoundLabel2" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3/RoundContainer/VBoxContainer" unique_id=1265790910]
+[node name="BossButton" type="Button" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3/RoundContainer/VBoxContainer" unique_id=2097270322]
+unique_name_in_owner = true
 layout_mode = 2
-theme_override_fonts/font = ExtResource("1_0hu4r")
-theme_override_font_sizes/font_size = 16
-text = "Click to reveal"
-horizontal_alignment = 1
+theme_override_font_sizes/font_size = 7
+text = "Reveal Boss"
 
 [node name="ScoreContainer" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3" unique_id=1619683111]
 layout_mode = 2
@@ -306,6 +308,7 @@ theme_override_font_sizes/font_size = 32
 text = "REWARD"
 
 [node name="RewardValue" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3/RewardContainer/VBoxContainer" unique_id=1910077949]
+unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 1, 0, 1)
 theme_override_fonts/font = ExtResource("1_0hu4r")
@@ -313,10 +316,13 @@ theme_override_font_sizes/font_size = 64
 text = "$4"
 horizontal_alignment = 1
 
-[node name="RewardValue2" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3/RewardContainer/VBoxContainer" unique_id=665040381]
+[node name="RewardBonus" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3/RewardContainer/VBoxContainer" unique_id=665040381]
+unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 0, 1)
 theme_override_fonts/font = ExtResource("1_0hu4r")
 theme_override_font_sizes/font_size = 32
 text = "+Bonus"
 horizontal_alignment = 1
+
+[connection signal="pressed" from="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3/RoundContainer/VBoxContainer/BossButton" to="." method="_boss_button_pressed"]
