@@ -87,11 +87,3 @@ enum FaceType {
 	METAL, # Prioritize opposite side
 	GLUE # Sticks to prioritize opposite side. (2 uses)
 }
-
-enum BossRound {
-	ROYALTY,
-	TYCOON,
-	HUNGER,
-	CLASH,
-	LUCK
-}

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="BossInfo" format=3 uid="uid://cocgkii0gibf7"]
+
+[ext_resource type="Script" uid="uid://o8raumiywie0" path="res://scripts/classes/boss-class.gd" id="1_fgcqf"]
+
+[resource]
+script = ExtResource("1_fgcqf")
+boss_id = 1
+boss_name = "Tycoon"
+boss_description = "The most played category is disabled."
+metadata/_custom_type_script = "uid://o8raumiywie0"

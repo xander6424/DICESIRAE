@@ -10,7 +10,7 @@ class RoundContainer:
 	var boss_round: bool = false
 	
 	var round_texture: Texture2D
-	var boss_type: DiceData.BossRound
+	var boss_type: BossData.BossRound
 	
 	var panel: PanelContainer
 	var round_label: Label
@@ -129,7 +129,7 @@ func select_boss() -> Texture2D:
 	
 	# Set final round boss
 	round_list[2].round_texture = DiceData.BOSS_TEXTURES[previous_index]
-	round_list[2].boss_type = previous_index as DiceData.BossRound
+	round_list[2].boss_type = previous_index as BossData.BossRound
 	GameData.boss_selected = true
 	
 	return round_list[2].round_texture
