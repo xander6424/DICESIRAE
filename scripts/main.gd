@@ -95,6 +95,8 @@ func _on_update_round_status() -> void:
 				roll_button.disabled = true
 				score_button.disabled = true
 				
+				round_display.update_round()
+				
 				# Discard all remaining dice
 				await DiceManager.discard_dice()
 				await DiceManager.round_ended()

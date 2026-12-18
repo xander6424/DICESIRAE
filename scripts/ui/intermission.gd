@@ -6,6 +6,7 @@ signal _on_update_round_status()
 @onready var shop_button: Button = %ShopButton
 @onready var shop: Control = %Shop
 @onready var intermission: Control = %Intermission
+@onready var round_display: Sprite2D = %RoundDisplay
 
 @onready var round_results_title: Label = %RoundResults
 @onready var cleared_label: Label = %Cleared
@@ -64,5 +65,8 @@ func shop_button_pressed():
 	background.color = Color(0.149, 0.122, 0.235, 1.0)
 	shop.visible = true
 	reset_intermission()
+	
+	if GameData.round_number % 3 == 0:
+		round_display.intermission_set_early()
 	
 	_on_update_round_status.emit()

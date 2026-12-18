@@ -14,7 +14,35 @@ border_width_right = 5
 border_width_bottom = 30
 border_color = Color(0.6079776, 0.6079777, 0.60797733, 1)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tvkhq"]
+bg_color = Color(0.31764707, 0.31764707, 0.31764707, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_left = 8.0
+expand_margin_right = 8.0
+expand_margin_bottom = 4.0
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tx3dm"]
+bg_color = Color(0.31727874, 0.31727865, 0.31727865, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_left = 8.0
+expand_margin_right = 8.0
+expand_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c330j"]
 bg_color = Color(0.31727874, 0.31727865, 0.31727865, 1)
 border_width_left = 3
 border_width_top = 3
@@ -59,7 +87,7 @@ theme_override_constants/separation = 15
 [node name="PanelContainer1" type="PanelContainer" parent="Container/MarginContainer/VBoxContainer" unique_id=63428297]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_tx3dm")
+theme_override_styles/panel = SubResource("StyleBoxFlat_tvkhq")
 
 [node name="HBoxContainer1" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer1" unique_id=1697195776]
 layout_mode = 2
@@ -207,7 +235,7 @@ horizontal_alignment = 1
 [node name="PanelContainer3" type="PanelContainer" parent="Container/MarginContainer/VBoxContainer" unique_id=524857252]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_tx3dm")
+theme_override_styles/panel = SubResource("StyleBoxFlat_c330j")
 
 [node name="HBoxContainer3" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer3" unique_id=1935933709]
 layout_mode = 2
