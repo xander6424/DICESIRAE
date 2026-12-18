@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://5ueudmkrdrm3" path="res://scenes/game/dice.tscn" id="2_h2yge"]
 [ext_resource type="FontFile" uid="uid://dife3qiih4s8x" path="res://assets/ui/font/m3x6.ttf" id="2_tipki"]
 [ext_resource type="Script" uid="uid://cnpmdpxg85t2q" path="res://scripts/ui/display/dice-hand.gd" id="3_ya4ey"]
+[ext_resource type="Texture2D" uid="uid://cogrse307h7pm" path="res://assets/dice/die-blank-32p.png" id="4_2wyq8"]
 [ext_resource type="Texture2D" uid="uid://cctu5thu5j8qp" path="res://assets/button/roll/rollbutton-32p.png" id="4_tipki"]
 [ext_resource type="Texture2D" uid="uid://0y1mpioim66n" path="res://assets/button/roll/rollbutton-hover-32p.png" id="5_85g3d"]
 [ext_resource type="Texture2D" uid="uid://bybiflpq4gb28" path="res://assets/ui/saved-dice-slots.png" id="5_eb6dy"]
@@ -172,6 +173,7 @@ text = "0/5"
 [node name="RoundDisplay" parent="." unique_id=1250637687 instance=ExtResource("24_y6deb")]
 unique_name_in_owner = true
 position = Vector2(27, 203)
+texture = ExtResource("4_2wyq8")
 
 [node name="RollingZone" parent="." unique_id=1361379270 instance=ExtResource("6_trceg")]
 position = Vector2(370, 160)

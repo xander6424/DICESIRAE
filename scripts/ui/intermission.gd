@@ -13,7 +13,6 @@ signal _on_update_round_status()
 @onready var overkill_bonus_label: Label = %OverkillBonus
 @onready var interest_label: Label = %Interest
 
-const CLEARED_MONEY: int = 2
 const OVERKILL_MONEY: int = 1
 var money_earned: int = 0
 
@@ -34,9 +33,9 @@ func _on_update_intermission() -> void:
 	
 	# Cleared round bonus
 	if GameData.round_won:
-		cleared_label.text = "Cleared . . . . . . . . . . . . . $" + str(CLEARED_MONEY)
+		cleared_label.text = "Cleared . . . . . . . . . . . . . $" + str(GameData.round_reward)
 		cleared_label.visible = true
-		money_earned += CLEARED_MONEY
+		money_earned += GameData.round_reward
 	# Spare lots for cash
 	if GameData.lots > 0:
 		spare_lots_label.text = "Spare Lots . . . . . . . . . . . $" + str(GameData.lots)

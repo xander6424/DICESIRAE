@@ -2,10 +2,6 @@ extends Sprite2D
 
 @onready var round_menu: Control = %RoundMenu
 
-@onready var round_label1: Label = %RoundLabel1
-@onready var round_label2: Label = %RoundLabel2
-@onready var round_label3: Label = %RoundLabel3
-
 var internal_counter: int = 0
 
 
@@ -16,9 +12,11 @@ func new_round() -> void:
 	if internal_counter > 2:
 		internal_counter = 0
 		round_menu.set_menu(GameData.round_number)
+		GameData.round_reward = 1
 		
 	self.texture = DiceData.ROUND_TEXTURES[internal_counter]
 	internal_counter += 1
+	GameData.round_reward += 1
 		
 	# this can also determine which boss is selected when its a round of 3?
 
