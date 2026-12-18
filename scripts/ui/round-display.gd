@@ -20,6 +20,9 @@ func new_round() -> void:
 		
 	# this can also determine which boss is selected when its a round of 3?
 
+func update_round() -> void:
+	round_menu.update_menu(internal_counter)
+
 func _round_button_pressed() -> void:
 	if !round_menu.visible:
 		round_menu.visible = true

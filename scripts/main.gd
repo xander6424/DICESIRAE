@@ -60,6 +60,7 @@ func _on_reset_round() -> void:
 	await DiceManager.round_started()
 	DiceManager.toggle_all_dice(DiceManager.DISABLE)
 	round_display.new_round()
+	round_display.update_round()
 	roll_button.disabled = false
 	score_button.disabled = false
 	

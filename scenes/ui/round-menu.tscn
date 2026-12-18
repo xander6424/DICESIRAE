@@ -7,18 +7,34 @@
 [ext_resource type="Texture2D" uid="uid://b4bde5tuoyo1m" path="res://assets/dice/round/die-round3-32p.png" id="4_ip1ul"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ip1ul"]
-bg_color = Color(0.36810192, 0.368102, 0.3681018, 1)
+bg_color = Color(0.60784316, 0.60784316, 0.60784316, 1)
 border_width_left = 5
 border_width_top = 5
 border_width_right = 5
 border_width_bottom = 30
 border_color = Color(0.6079776, 0.6079777, 0.60797733, 1)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tx3dm"]
+bg_color = Color(0.31727874, 0.31727865, 0.31727865, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_left = 8.0
+expand_margin_right = 8.0
+expand_margin_bottom = 4.0
+
 [node name="RoundMenu" type="Control" unique_id=2008811782]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = -340.0
+offset_bottom = -10.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ip1ul")
@@ -26,61 +42,66 @@ script = ExtResource("1_ip1ul")
 [node name="Container" type="PanelContainer" parent="." unique_id=187845009]
 layout_mode = 0
 offset_right = 300.0
-offset_bottom = 375.0
+offset_bottom = 370.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_ip1ul")
 
 [node name="MarginContainer" type="MarginContainer" parent="Container" unique_id=2092733945]
-custom_minimum_size = Vector2(0, 340)
 layout_mode = 2
-theme_override_constants/margin_left = 12
+theme_override_constants/margin_left = 10
 theme_override_constants/margin_top = 0
-theme_override_constants/margin_right = 12
-theme_override_constants/margin_bottom = 4
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 0
 
 [node name="VBoxContainer" type="VBoxContainer" parent="Container/MarginContainer" unique_id=845117741]
 layout_mode = 2
+theme_override_constants/separation = 15
 
-[node name="HBoxContainer1" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer" unique_id=1697195776]
+[node name="PanelContainer1" type="PanelContainer" parent="Container/MarginContainer/VBoxContainer" unique_id=63428297]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_tx3dm")
+
+[node name="HBoxContainer1" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer1" unique_id=1697195776]
 layout_mode = 2
 size_flags_vertical = 3
 alignment = 1
 
-[node name="RoundContainer" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/HBoxContainer1" unique_id=1782935103]
+[node name="RoundContainer" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer1/HBoxContainer1" unique_id=1782935103]
 layout_mode = 2
 size_flags_horizontal = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Container/MarginContainer/VBoxContainer/HBoxContainer1/RoundContainer" unique_id=1395774486]
+[node name="VBoxContainer" type="VBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer1/HBoxContainer1/RoundContainer" unique_id=1395774486]
 layout_mode = 2
 
-[node name="RoundLabel1" type="Label" parent="Container/MarginContainer/VBoxContainer/HBoxContainer1/RoundContainer/VBoxContainer" unique_id=529710169]
+[node name="RoundLabel1" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer1/HBoxContainer1/RoundContainer/VBoxContainer" unique_id=529710169]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_0hu4r")
 theme_override_font_sizes/font_size = 32
 text = "ROUND N"
 
-[node name="RoundTexture" type="TextureRect" parent="Container/MarginContainer/VBoxContainer/HBoxContainer1/RoundContainer/VBoxContainer" unique_id=384333507]
+[node name="RoundTexture" type="TextureRect" parent="Container/MarginContainer/VBoxContainer/PanelContainer1/HBoxContainer1/RoundContainer/VBoxContainer" unique_id=384333507]
 layout_mode = 2
 texture = ExtResource("2_bld0s")
 expand_mode = 5
 stretch_mode = 5
 
-[node name="ScoreContainer" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/HBoxContainer1" unique_id=1267066344]
+[node name="ScoreContainer" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer1/HBoxContainer1" unique_id=1267066344]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Container/MarginContainer/VBoxContainer/HBoxContainer1/ScoreContainer" unique_id=1107296799]
+[node name="VBoxContainer" type="VBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer1/HBoxContainer1/ScoreContainer" unique_id=1107296799]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="ScoreLabel" type="Label" parent="Container/MarginContainer/VBoxContainer/HBoxContainer1/ScoreContainer/VBoxContainer" unique_id=2026927731]
+[node name="ScoreLabel" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer1/HBoxContainer1/ScoreContainer/VBoxContainer" unique_id=2026927731]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_0hu4r")
 theme_override_font_sizes/font_size = 32
 text = "Score to beat"
 horizontal_alignment = 1
 
-[node name="ScoreValue1" type="Label" parent="Container/MarginContainer/VBoxContainer/HBoxContainer1/ScoreContainer/VBoxContainer" unique_id=1482663629]
+[node name="ScoreValue1" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer1/HBoxContainer1/ScoreContainer/VBoxContainer" unique_id=1482663629]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_0hu4r")
@@ -88,20 +109,20 @@ theme_override_font_sizes/font_size = 32
 text = "x"
 horizontal_alignment = 1
 
-[node name="RewardContainer" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/HBoxContainer1" unique_id=1304385457]
+[node name="RewardContainer" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer1/HBoxContainer1" unique_id=1304385457]
 layout_mode = 2
 size_flags_horizontal = 10
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Container/MarginContainer/VBoxContainer/HBoxContainer1/RewardContainer" unique_id=298183725]
+[node name="VBoxContainer" type="VBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer1/HBoxContainer1/RewardContainer" unique_id=298183725]
 layout_mode = 2
 
-[node name="RewardLabel" type="Label" parent="Container/MarginContainer/VBoxContainer/HBoxContainer1/RewardContainer/VBoxContainer" unique_id=525364647]
+[node name="RewardLabel" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer1/HBoxContainer1/RewardContainer/VBoxContainer" unique_id=525364647]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_0hu4r")
 theme_override_font_sizes/font_size = 32
 text = "REWARD"
 
-[node name="RewardValue" type="Label" parent="Container/MarginContainer/VBoxContainer/HBoxContainer1/RewardContainer/VBoxContainer" unique_id=958164211]
+[node name="RewardValue" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer1/HBoxContainer1/RewardContainer/VBoxContainer" unique_id=958164211]
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 1, 0, 1)
 theme_override_fonts/font = ExtResource("1_0hu4r")
@@ -109,47 +130,52 @@ theme_override_font_sizes/font_size = 64
 text = "$2"
 horizontal_alignment = 1
 
-[node name="HBoxContainer2" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer" unique_id=1928855342]
+[node name="PanelContainer2" type="PanelContainer" parent="Container/MarginContainer/VBoxContainer" unique_id=786391449]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_tx3dm")
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer2" unique_id=1928855342]
 layout_mode = 2
 size_flags_vertical = 3
 alignment = 1
 
-[node name="RoundContainer" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=178644611]
+[node name="RoundContainer" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer2/HBoxContainer2" unique_id=178644611]
 layout_mode = 2
 size_flags_horizontal = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Container/MarginContainer/VBoxContainer/HBoxContainer2/RoundContainer" unique_id=1220596298]
+[node name="VBoxContainer" type="VBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer2/HBoxContainer2/RoundContainer" unique_id=1220596298]
 layout_mode = 2
 
-[node name="RoundLabel2" type="Label" parent="Container/MarginContainer/VBoxContainer/HBoxContainer2/RoundContainer/VBoxContainer" unique_id=1881458337]
+[node name="RoundLabel2" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer2/HBoxContainer2/RoundContainer/VBoxContainer" unique_id=1881458337]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_0hu4r")
 theme_override_font_sizes/font_size = 32
 text = "ROUND N"
 
-[node name="RoundTexture" type="TextureRect" parent="Container/MarginContainer/VBoxContainer/HBoxContainer2/RoundContainer/VBoxContainer" unique_id=1043400143]
+[node name="RoundTexture" type="TextureRect" parent="Container/MarginContainer/VBoxContainer/PanelContainer2/HBoxContainer2/RoundContainer/VBoxContainer" unique_id=1043400143]
 layout_mode = 2
 texture = ExtResource("3_b7v7r")
 expand_mode = 5
 stretch_mode = 5
 
-[node name="ScoreContainer" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=810225352]
+[node name="ScoreContainer" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer2/HBoxContainer2" unique_id=810225352]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Container/MarginContainer/VBoxContainer/HBoxContainer2/ScoreContainer" unique_id=1922104342]
+[node name="VBoxContainer" type="VBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer2/HBoxContainer2/ScoreContainer" unique_id=1922104342]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="ScoreLabel" type="Label" parent="Container/MarginContainer/VBoxContainer/HBoxContainer2/ScoreContainer/VBoxContainer" unique_id=2049355209]
+[node name="ScoreLabel" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer2/HBoxContainer2/ScoreContainer/VBoxContainer" unique_id=2049355209]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_0hu4r")
 theme_override_font_sizes/font_size = 32
 text = "Score to beat"
 horizontal_alignment = 1
 
-[node name="ScoreValue2" type="Label" parent="Container/MarginContainer/VBoxContainer/HBoxContainer2/ScoreContainer/VBoxContainer" unique_id=336678431]
+[node name="ScoreValue2" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer2/HBoxContainer2/ScoreContainer/VBoxContainer" unique_id=336678431]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_0hu4r")
@@ -157,20 +183,20 @@ theme_override_font_sizes/font_size = 32
 text = "x"
 horizontal_alignment = 1
 
-[node name="RewardContainer" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=2017231660]
+[node name="RewardContainer" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer2/HBoxContainer2" unique_id=2017231660]
 layout_mode = 2
 size_flags_horizontal = 10
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Container/MarginContainer/VBoxContainer/HBoxContainer2/RewardContainer" unique_id=1034416402]
+[node name="VBoxContainer" type="VBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer2/HBoxContainer2/RewardContainer" unique_id=1034416402]
 layout_mode = 2
 
-[node name="RewardLabel" type="Label" parent="Container/MarginContainer/VBoxContainer/HBoxContainer2/RewardContainer/VBoxContainer" unique_id=824257427]
+[node name="RewardLabel" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer2/HBoxContainer2/RewardContainer/VBoxContainer" unique_id=824257427]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_0hu4r")
 theme_override_font_sizes/font_size = 32
 text = "REWARD"
 
-[node name="RewardValue" type="Label" parent="Container/MarginContainer/VBoxContainer/HBoxContainer2/RewardContainer/VBoxContainer" unique_id=990712375]
+[node name="RewardValue" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer2/HBoxContainer2/RewardContainer/VBoxContainer" unique_id=990712375]
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 1, 0, 1)
 theme_override_fonts/font = ExtResource("1_0hu4r")
@@ -178,54 +204,59 @@ theme_override_font_sizes/font_size = 64
 text = "$3"
 horizontal_alignment = 1
 
-[node name="HBoxContainer3" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer" unique_id=1935933709]
+[node name="PanelContainer3" type="PanelContainer" parent="Container/MarginContainer/VBoxContainer" unique_id=524857252]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_tx3dm")
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer3" unique_id=1935933709]
 layout_mode = 2
 size_flags_vertical = 3
 alignment = 1
 
-[node name="RoundContainer" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1418061086]
+[node name="RoundContainer" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3" unique_id=1418061086]
 layout_mode = 2
 size_flags_horizontal = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Container/MarginContainer/VBoxContainer/HBoxContainer3/RoundContainer" unique_id=1754511558]
+[node name="VBoxContainer" type="VBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3/RoundContainer" unique_id=1754511558]
 layout_mode = 2
 
-[node name="RoundLabel3" type="Label" parent="Container/MarginContainer/VBoxContainer/HBoxContainer3/RoundContainer/VBoxContainer" unique_id=2007484619]
+[node name="RoundLabel3" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3/RoundContainer/VBoxContainer" unique_id=2007484619]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_0hu4r")
 theme_override_font_sizes/font_size = 32
 text = "ROUND N"
 
-[node name="RoundTexture" type="TextureRect" parent="Container/MarginContainer/VBoxContainer/HBoxContainer3/RoundContainer/VBoxContainer" unique_id=597713378]
+[node name="RoundTexture" type="TextureRect" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3/RoundContainer/VBoxContainer" unique_id=597713378]
 layout_mode = 2
 texture = ExtResource("4_ip1ul")
 expand_mode = 5
 stretch_mode = 5
 
-[node name="RoundLabel2" type="Label" parent="Container/MarginContainer/VBoxContainer/HBoxContainer3/RoundContainer/VBoxContainer" unique_id=1265790910]
+[node name="RoundLabel2" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3/RoundContainer/VBoxContainer" unique_id=1265790910]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_0hu4r")
 theme_override_font_sizes/font_size = 16
 text = "Click to reveal"
 horizontal_alignment = 1
 
-[node name="ScoreContainer" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1619683111]
+[node name="ScoreContainer" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3" unique_id=1619683111]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Container/MarginContainer/VBoxContainer/HBoxContainer3/ScoreContainer" unique_id=1107868167]
+[node name="VBoxContainer" type="VBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3/ScoreContainer" unique_id=1107868167]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="ScoreLabel" type="Label" parent="Container/MarginContainer/VBoxContainer/HBoxContainer3/ScoreContainer/VBoxContainer" unique_id=1556916472]
+[node name="ScoreLabel" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3/ScoreContainer/VBoxContainer" unique_id=1556916472]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_0hu4r")
 theme_override_font_sizes/font_size = 32
 text = "Score to beat"
 horizontal_alignment = 1
 
-[node name="ScoreValue3" type="Label" parent="Container/MarginContainer/VBoxContainer/HBoxContainer3/ScoreContainer/VBoxContainer" unique_id=942024438]
+[node name="ScoreValue3" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3/ScoreContainer/VBoxContainer" unique_id=942024438]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_0hu4r")
@@ -233,20 +264,20 @@ theme_override_font_sizes/font_size = 32
 text = "x"
 horizontal_alignment = 1
 
-[node name="RewardContainer" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=2026421656]
+[node name="RewardContainer" type="HBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3" unique_id=2026421656]
 layout_mode = 2
 size_flags_horizontal = 10
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Container/MarginContainer/VBoxContainer/HBoxContainer3/RewardContainer" unique_id=94813521]
+[node name="VBoxContainer" type="VBoxContainer" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3/RewardContainer" unique_id=94813521]
 layout_mode = 2
 
-[node name="RewardLabel" type="Label" parent="Container/MarginContainer/VBoxContainer/HBoxContainer3/RewardContainer/VBoxContainer" unique_id=1932933096]
+[node name="RewardLabel" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3/RewardContainer/VBoxContainer" unique_id=1932933096]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_0hu4r")
 theme_override_font_sizes/font_size = 32
 text = "REWARD"
 
-[node name="RewardValue" type="Label" parent="Container/MarginContainer/VBoxContainer/HBoxContainer3/RewardContainer/VBoxContainer" unique_id=1910077949]
+[node name="RewardValue" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3/RewardContainer/VBoxContainer" unique_id=1910077949]
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 1, 0, 1)
 theme_override_fonts/font = ExtResource("1_0hu4r")
@@ -254,7 +285,7 @@ theme_override_font_sizes/font_size = 64
 text = "$4"
 horizontal_alignment = 1
 
-[node name="RewardValue2" type="Label" parent="Container/MarginContainer/VBoxContainer/HBoxContainer3/RewardContainer/VBoxContainer" unique_id=665040381]
+[node name="RewardValue2" type="Label" parent="Container/MarginContainer/VBoxContainer/PanelContainer3/HBoxContainer3/RewardContainer/VBoxContainer" unique_id=665040381]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 0, 1)
 theme_override_fonts/font = ExtResource("1_0hu4r")
