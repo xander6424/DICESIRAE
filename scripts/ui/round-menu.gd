@@ -100,12 +100,16 @@ func update_menu(value: int) -> void:
 
 
 func _boss_button_pressed() -> void:
-	# Disable boss round rewards
-	boss_button.disabled = true
+	# Forfeit boss round rewards
 	reward_value.text = "$0"
 	reward_bonus.text = "-Bonus"
 	reward_value.add_theme_color_override("font_color", Color.RED)
 	reward_bonus.add_theme_color_override("font_color", Color.RED)
+	
+	select_boss()
+
+func select_boss() -> Texture2D:
+	boss_button.disabled = true
 	
 	var duration: float = 1.4
 	var previous_index: int = 0
@@ -126,4 +130,6 @@ func _boss_button_pressed() -> void:
 	# Set final round boss
 	round_list[2].round_texture = DiceData.BOSS_TEXTURES[previous_index]
 	round_list[2].boss_type = previous_index as DiceData.BossRound
+	GameData.boss_selected = true
 	
+	return round_list[2].round_texture

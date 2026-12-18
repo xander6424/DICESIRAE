@@ -24,6 +24,10 @@ func new_round() -> void:
 func update_round() -> void:
 	round_menu.update_menu(internal_counter)
 
+func start_boss() -> void:
+	var boss_round: Texture2D = await round_menu.select_boss()
+	self.texture = boss_round
+
 func _round_button_pressed() -> void:
 	if !round_menu.visible:
 		round_menu.visible = true

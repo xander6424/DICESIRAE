@@ -59,8 +59,15 @@ func _on_reset_round() -> void:
 	# Move all dice to draw pile and shuffle
 	await DiceManager.round_started()
 	DiceManager.toggle_all_dice(DiceManager.DISABLE)
+	
 	round_display.new_round()
 	round_display.update_round()
+	if GameData.round_number % 3 == 0: 
+		if !GameData.boss_selected:
+			await round_display.start_boss()
+		
+		# activate beginning of round boss ability
+	
 	roll_button.disabled = false
 	score_button.disabled = false
 	
